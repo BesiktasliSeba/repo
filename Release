@@ -6,16 +6,16 @@ Codename: ios
 Architectures: iphoneos-arm64
 Components: main
 Description: A macOS-style menu bar, Dock and windows for jailbroken iPads (rootless, iPadOS 15-18).
-Date: Thu, 26 Nov 2026 02:20:06 GMT
+Date: Sat, 28 Nov 2026 18:31:33 GMT
 MD5Sum:
- 03a649341f01fa9efd2258a7df4eb04a      23153 Packages
- 0791628aab1148ff914accabea28b214       3051 Packages.bz2
- 4624c4e26f6b13b08f7ba32d86b376df       2604 Packages.xz
+ 49062407cdeaf474e87a5708c1551c79      24206 Packages
+ 10bec9d12315e160bcc22a26e3b83302       3146 Packages.bz2
+ a0511f4265362c619cf15ea29af1cb38       2696 Packages.xz
 SHA1:
- 97df46b779283c966f070ef292062d680aac311e      23153 Packages
- f0483f2a8162d8fb18e7d4a9d435dac4e99aca24       3051 Packages.bz2
- 07777d282ea2e079698ff0146ed5b9707896a9b5       2604 Packages.xz
+ 161d6620308a60987767f5309ac82f479f78a680      24206 Packages
+ f4c5af8f2ba76b3c6f35cf50c93d3efe8579655c       3146 Packages.bz2
+ f9167ce4ada2d3afed90f008bec28480b5e6774a       2696 Packages.xz
 SHA256:
- 4aadd61eab9a0604509c7279642f3a70d713c715d9fefe722e3f158e5b0adfa4      23153 Packages
- 58d8632495c842c7cf570ee44ae6b0c7f0f0a2c1ab8b1dbf1f7c288ffff17d59       3051 Packages.bz2
- 03c0dad116d142ce0d393907a965a2710fa994dc97cc0447eefffed44ad97031       2604 Packages.xz
+ ab3ea48a97ef29b814b41cf1812e414d00d8f187ec9bd985d62b76af5c6ae66c      24206 Packages
+ 8d18bdd03f4df7a9cc6e370c16f71f5218be0091e3cc5d327e28c9e16e6e4b1d       3146 Packages.bz2
+ 31fe4136ea4a3b187a68c2092793abe7b5bf38229558f5df866139a163759037       2696 Packages.xz
