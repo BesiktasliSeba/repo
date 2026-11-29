@@ -72,7 +72,7 @@
     <tr><td>Tested</td><td>iPad Pro 12.9" (2nd generation), iPadOS 17.5.1 (palera1n): Stage Manager with TrollPad, Aerial 5.1 and Zetsu</td></tr>
     <tr><td>Tested</td><td>iPad Pro 12.9" (4th generation), iPadOS 18.5 (Dopamine): Stage Manager, Aerial 5.1 and Zetsu</td></tr>
     <tr><td>Other iPads</td><td>iPadOS 15 to 18 will likely work (untested)</td></tr>
-    <tr><td>Reported by users</td><td>iPad Pro (M2, 2022): the Stage Manager engine is offered on iPadOS 16.1 and later, and as &quot;Untested&quot; on 16.0, where a user confirmed the basics (windows, resizing, traffic lights); on 16.3.1 a user confirmed it can be picked and runs.</td></tr>
+    <tr><td>Reported by users</td><td>iPad Pro (M2, 2022), iPadOS 16.0 to 16.6, with Stage Manager, Zetsu and Aerial</td></tr>
     <tr><td>Reported working</td><td>iPad Pro 10.5", iPadOS 16.6.1 (by users)</td></tr>
     <tr><td>Reported working</td><td>iPad (5th generation), iPadOS 16.7.16 (by a user)</td></tr>
     <tr><td>Reported by a user</td><td>iPad Air (5th generation), iPadOS 16.3.1, with the Stage Manager engine</td></tr>
@@ -88,9 +88,9 @@
     <li>The tweak's own menus and Settings pages are in English only.</li>
     <li>Apple's Stage Manager (iPadOS 16 to 18) stays off while another window engine runs, because two window systems would fight over the same apps. To use it, pick Stage Manager as the window engine in Settings &gt; Windows &amp; Multitasking &gt; Window Engine.</li>
     <li>With the Stage Manager engine, a desktop holds up to 7 windows.</li>
-    <li>Some apps, like many games, only run full screen. The camera works only full screen (iPadOS pauses it in a window), and Photos opened from the Camera stays full screen.</li>
+    <li>Some apps, like many games, only run full screen. Except with the Stage Manager engine on iPadOS 18, the Camera app works only full screen (iPadOS pauses it in a window), and Photos opened from the Camera stays full screen.</li>
     <li>Over Apple's Lightning Digital AV Adapter, a TV's own display settings and desktops last until you plug it in again. AirPlay and USB-C keep them.</li>
-    <li>Finder can't show iCloud Drive (iPadOS doesn't allow it), drag and drop goes from Finder into apps but not back yet, and drives have been tested on iPadOS 15 only.</li>
+    <li>Finder can't show iCloud Drive (iPadOS doesn't allow it), and drag and drop goes from Finder into apps but not back yet.</li>
     <li>On iPadOS 15, Safari's sound can stop another app that plays alone, as on a stock iPad. Control Center's Now Playing shows one app at a time.</li>
     <li>On iPadOS 18, the Control Center size slider doesn't resize the Mac Control Center yet.</li>
     <li>Aerial 5.0 and 5.1 have to be activated in their own settings before they open windows.</li>
@@ -107,6 +107,7 @@
   </ul>
 
   <h2>Changelog</h2>
+  <div class="card"><h3>1.8.9.1.1</h3><h4>Fixes</h4><ul><li>Fixed iPads that stopped charging after an update, even with Charge Limit off.</li></ul></div>
   <div class="card"><h3>1.8.9.1</h3><h4>Fixes</h4><ul><li>A Dock on the left or right now stays in view while you type instead of disappearing until typing ends, and typing with a hardware or floating keyboard no longer hides the Dock.</li><li>Double-tapping a window's title bar again after Fill or Zoom now gives the window its size from before even after Dock changes, menu bar slides or a small drag that snaps back. It used to stop responding until you picked another layout.</li><li>Window &gt; Bring All to Front now brings smaller windows hidden behind a larger window in front of it, instead of leaving them covered.</li><li>With the Stage Manager engine, and while the auto-hiding menu bar slides down, the first tap on a window's red, yellow or green button now works every time instead of sometimes doing nothing.</li><li>With the Stage Manager engine on iPadOS 18, resizing a window from its top edge is now smooth all the way to the menu bar instead of jumping mid-drag.</li><li>On iPadOS 18, iPadOS's grey pointer shape no longer shows behind the Mac resize pointers at window edges and corners.</li><li>Recent Windows Strip no longer runs its window check in the background while turned off.</li></ul></div>
   <div class="card"><h3>1.8.9</h3><h4>New</h4><ul><li>Mac Lock Screen: your Lock Screen looks like a Mac's, with a Mac clock, your picture and name above the unlock hint, Mac-style cards and, on iPadOS 15 and 16, a blurred wallpaper. Each part is optional. It's off by default: turn it on in Settings &gt; Status Bar &gt; Mac Lock Screen.</li><li>Mac pointer: macOS's resize pointers at window edges and corners, on Stage Manager windows on iPadOS 18 (instead of iPadOS's grey circle with arrows) and at the resize corners of Aerial, Zetsu and MilkyWay4 windows. It's on by default on iPadOS 18; on iPadOS 15 to 17, turn on Mac Resize Pointers in Settings &gt; Pointer.</li></ul><h4>Fixes</h4><ul><li>With the Stage Manager engine, a window of an app with its own size in App Window Sizes can now be moved partly off the screen's edges on iPads where it used to spring back inside (#20).</li><li>With the Stage Manager engine, a tap on a Dock icon over a window no longer also brings that window to the front (#20).</li><li>With the Stage Manager engine, a window dragged past the left or right edge of the screen from just below its title bar now stays there, as one dragged by its title bar does. It used to jump back inside.</li><li>Hide Status Bar on Lock Screen in Settings &gt; Status Bar now hides the Lock Screen's status bar on iPadOS 16 and 18 too. It used to stay there.</li></ul></div>
   <div class="card"><h3>1.8.8.4</h3><h4>Improvements</h4><ul><li>Recent Windows Strip: minimized windows now fly into it and wait there, as with Stage Manager on a Mac. Tap or click one to swap it with the window in front, or drag windows in and out of it. The Home Screen keeps room for it, so it no longer covers icons. It's off by default: to use it on iPadOS 15 with Aerial, Zetsu or MilkyWay4, turn it on in Settings &gt; Windows &amp; Multitasking &gt; Recent Windows Strip.</li><li>Mac Switcher: swiping a window up to quit it now flies it away smoothly and keeps the Mac Switcher open, instead of jumping to the Home Screen (iPadOS 16 to 18 with the Stage Manager engine, and full-screen apps with Aerial).</li><li>With Aerial 5 on iPadOS 15 and 18, apps you open into a window now take less memory and graphics work to draw (up to about 45 MB less), with the same look.</li></ul><h4>Fixes</h4><ul><li>With the Stage Manager engine and Automatically Hide and Show the Status Bar on, windows now reach the top of the screen, and their title bars slide down with the menu bar when it appears and back up when it hides, as with the other engines.</li><li>Holding a click on one of your desktop files or folders, or on the empty desktop, now opens its menu instead of starting Home Screen editing.</li><li>With Aerial, a window you locked with Aerial's Lock no longer snaps to a screen edge when you let go of it near one.</li></ul></div>
@@ -234,7 +235,7 @@
 
   <p>Also on <a href="https://havoc.app/package/macstatusbardoc">Havoc</a>, with the same package.</p>
 
-  <p class="muted">Version 1.8.9.1 &middot; iPadOS 15.0&ndash;18.x &middot; by besiktasliseba</p>
+  <p class="muted">Version 1.8.9.1.1 &middot; iPadOS 15.0&ndash;18.x &middot; by besiktasliseba</p>
 </main>
 </body>
 </html>
