@@ -100,6 +100,9 @@ base = os.environ['BASE_URL']
 verified = set()
 if os.path.exists(os.path.join('debs', '.verified')):
     verified = {l.split()[0] for l in open(os.path.join('debs', '.verified')) if l.strip()}
+hidden = set()
+if os.path.exists(os.path.join('debs', '.hidden')):
+    hidden = {l.split()[0] for l in open(os.path.join('debs', '.hidden')) if l.strip() and not l.lstrip().startswith('#')}
 entries = []
 for fn in sorted(os.listdir('debs')):
     if not fn.endswith('.deb'): continue
@@ -107,6 +110,8 @@ for fn in sorted(os.listdir('debs')):
     raw = open(p, 'rb').read()
     fields = parse(control_of(p))
     version = dict((k.lower(), v) for k, v in fields).get('version', '')
+    if fn in hidden or version in hidden:
+        print(f'hidden {fn} ({version})'); continue
     if '+debug' in version:
         raise SystemExit(f'refusing to index {fn}: Version {version} is a debug build (remove it from debs/)')
     if hashlib.sha256(raw).hexdigest() not in verified:
