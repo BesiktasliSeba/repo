@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MirrorFill (Beta)</title>
+<style>
+body { font: 15px -apple-system, Helvetica, Arial, sans-serif; margin: 0; padding: 12px; background: #efeff4; color: #000; }
+.card { background: #fff; border-radius: 8px; padding: 12px 14px; margin: 0 0 12px; }
+h1 { font-size: 20px; margin: 0 0 4px; }
+h2 { font-size: 13px; text-transform: uppercase; color: #6d6d72; font-weight: normal; margin: 16px 4px 6px; }
+p, li { line-height: 1.4; }
+ul { padding-left: 20px; margin: 6px 0; }
+table { border-collapse: collapse; width: 100%; font-size: 13px; }
+td, th { text-align: left; padding: 5px 4px; border-bottom: 1px solid #e0e0e5; vertical-align: top; }
+.small { color: #6d6d72; font-size: 13px; }
+</style>
+</head>
+<body>
+<div class="card">
+<h1>MirrorFill (Beta)</h1>
+<p>Full screen TV mirroring for iOS 9.3.5 and 9.3.6.</p>
+<p>When you connect a TV, iOS 9 mirrors your screen as a small picture with black bars around it, shrunk a bit more for the TV's safe area. MirrorFill shows the same live picture at the TV's full height, upright in every orientation, edge to edge, and fills the sides with your blurred wallpaper instead of black bars.</p>
+</div>
+
+<h2>What it does</h2>
+<div class="card">
+<ul>
+<li>The picture fills the TV's full height instead of about 90 % of it, in portrait and in landscape.</li>
+<li>The sides show your wallpaper, blurred (the default), sharp, or plain black. While an app is open the sides are dimmed.</li>
+<li>Edge to edge, or iOS's safe border if your TV cuts the edges.</li>
+<li>Turn it off in Settings and iOS's own mirroring is back at once, no respring needed.</li>
+<li>Without a TV it costs nothing measurable.</li>
+</ul>
+</div>
+
+<h2>Requirements</h2>
+<div class="card">
+<ul>
+<li>iOS 9.3.5 or 9.3.6, jailbroken, with Cydia Substrate and PreferenceLoader.</li>
+<li>An A5 or A5X device: iPad 2, iPad (3rd generation), iPad mini (1st generation), iPhone 4S, iPod touch (5th generation).</li>
+<li>Apple's Digital AV Adapter (HDMI; only the Lightning adapter is tested so far; the 30-pin adapter is not tested yet).</li>
+</ul>
+<p class="small">After installing, tap Restart SpringBoard in Cydia. MirrorFill also needs backboardd (the screen's render server) restarted, and Cydia's Restart SpringBoard does that. A respring that only restarts SpringBoard does not; Settings &gt; MirrorFill then asks for one more respring.</p>
+</div>
+
+<h2>Tested</h2>
+<div class="card">
+<table>
+<tr><th>Device</th><th>Status</th></tr>
+<tr><td>iPad mini (1st generation), iOS 9.3.6, Lightning Digital AV Adapter, TV picture at 1600x900 (what the adapter gives this iPad by default) and at 1920x1080</td><td>Tested</td></tr>
+<tr><td>iOS 9.3.5, iPod touch (5th generation), iPad 2, iPad (3rd generation), iPhone 4S, the 30-pin and VGA adapters</td><td>Not tested yet</td></tr>
+<tr><td>A6 / A6X devices (iPhone 5, 5c, iPad 4th generation)</td><td>Not supported yet</td></tr>
+</table>
+<p class="small">Checked on the iPad mini at 1600x900: the Home Screen with all three side fills, all four orientations, apps in portrait and in landscape, scrolling, Fit to TV Edges off, and turning it off and on live without a respring. At 1920x1080 also Control Center, the app switcher, the keyboard, the Lock Screen and an inline video in Safari. After a reboot (untethered jailbreak) it was full screen on the TV again by itself, with no respring.</p>
+<p class="small">Not tested yet: stepping aside for apps that show their own picture on the TV, protected (DRM) video, what the TV shows while the device's screen is off, Notification Center with the stock gesture and Today widgets, pulling the adapter out while it runs (only checked in software), a TV set to the screen's own size, AirPlay mirroring.</p>
+<p class="small">MirrorFill only changes system code it has checked byte for byte first. On an iOS build or a 32-bit device it does not know, it changes nothing and iOS's own mirroring works as usual. Cydia does not install it on 64-bit devices.</p>
+</div>
+
+<h2>Settings</h2>
+<div class="card">
+<ul>
+<li><b>Full Screen on TV</b>: on or off.</li>
+<li><b>Fill</b>: Blurred Wallpaper, Wallpaper or Black at the sides.</li>
+<li><b>Dim Sides in Apps</b>: darker sides while an app is open.</li>
+<li><b>Fit to TV Edges</b>: the whole TV, or iOS's safe border.</li>
+</ul>
+<p class="small">The status line at the top of Settings &gt; MirrorFill says what it is doing right now.</p>
+</div>
+
+<h2>Known limits (beta)</h2>
+<div class="card">
+<ul>
+<li>With an app open and moving, the TV is refreshed up to 30 times a second. With an app that stands still it costs about 3 % of one CPU core more than iOS's own mirroring on an iPad mini, on the Home Screen less than 1 %.</li>
+<li>A TV whose picture has the same size as the screen leaves nothing to fill: MirrorFill steps aside and iOS's own mirroring shows.</li>
+<li>If SpringBoard stops while MirrorFill starts on the TV, MirrorFill pauses itself. Try Again in Settings starts it again.</li>
+</ul>
+</div>
+
+<h2>Remove</h2>
+<div class="card">
+<p>Remove it in Cydia and tap Restart SpringBoard. iOS's own mirroring is back and nothing of MirrorFill keeps running. Its settings file stays, as with most tweaks.</p>
+</div>
+
+<div class="card">
+<p>More details and issue tracker (docs and issues only, no source in this beta): <a href="https://github.com/BesiktasliSeba/MirrorFill" target="_blank" rel="noopener">https://github.com/BesiktasliSeba/MirrorFill</a></p>
+</div>
+
+<h2>Changelog</h2>
+<div class="card">
+<p><b>1.0 beta 1</b></p>
+<ul>
+<li>First beta, tested on the iPad mini (1st generation) with the Lightning Digital AV Adapter.</li>
+<li>Full screen TV mirroring on iOS 9.3.5 and 9.3.6 for A5 and A5X devices.</li>
+<li>Blurred wallpaper, wallpaper or black at the sides.</li>
+<li>Edge to edge on the TV, or iOS's safe border.</li>
+<li>Low cost: the TV is refreshed when the screen changes, not all the time.</li>
+<li>Steps aside for a TV with the same picture size as the screen.</li>
+<li>Pauses itself if SpringBoard stops while it starts on the TV.</li>
+</ul>
+</div>
+</body>
+</html>

@@ -1,0 +1,21 @@
+Origin: besiktasliseba legacy
+Label: besiktasliseba (iOS 9)
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm
+Components: main
+Description: Tweaks for older jailbroken iPhones and iPads (iOS 9).
+Date: Wed, 02 Dec 2026 22:13:09 GMT
+MD5Sum:
+ be94e5fcf1daadcbfba5977dcaefa8c2       1001 Packages
+ f5cc9299ab675ff6714feee58c581f10        618 Packages.gz
+ 1c0cf2aa57354e96bb6a40ff76b72dfa        690 Packages.bz2
+SHA1:
+ 7d9c27716d649e1b166c66265097c67a84d3a078       1001 Packages
+ 50e928742232dcb017daf196cfc157383c03ed79        618 Packages.gz
+ 69e5e4dfa475ad1500f8a53e202c0144eeb318c2        690 Packages.bz2
+SHA256:
+ 20228494108aed94efde09d0d863eb256fe8006c02b57fab8b3bbd2e3f194865       1001 Packages
+ 0902e14348adcc13aeac0859d8d7b215887c229a46ebc69c9e81fba942c57265        618 Packages.gz
+ 8ec7cd08ed0f54f0453024c3e6674b1e566ee6211424aa22d5731ec19a36667b        690 Packages.bz2
