@@ -152,7 +152,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "1.8.9.5"
+          "text": "1.8.9.5.1"
         },
         {
           "class": "DepictionTableTextView",
@@ -183,6 +183,15 @@
       "tabname": "Changelog",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.8.9.5.1",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### Fixes\n- The Home Screen no longer crashes when you swipe between pages while a tweak animates the pages in 3D."
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "1.8.9.5",
