@@ -602,3 +602,24 @@ Size: 3858564
 MD5sum: ee1f92490124d9efd4cb572c48719a53
 SHA1: f689d8efdb1c3c210fb51207ccb63c035cbc70ba
 SHA256: b3bdfea1f60fe5f37a354d669a35a67dba14546cf156147efa2102498dd01975
+
+Package: com.besiktasliseba.macstatusbaranddock
+Name: MacStatusBar&Dock
+Description: A macOS-style status bar, menus, windows and Dock for iPadOS. iPad only.
+Maintainer: besiktasliseba
+Author: besiktasliseba
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate | org.coolstar.libhooker | ellekit, com.opa334.altlist, com.opa334.choicy | com.exile90.icleanerpro
+Conflicts: com.mikiyan1978.macdock
+Replaces: com.besiktasliseba.macdesktop
+Architecture: iphoneos-arm64
+Version: 1.8.9.9
+Installed-Size: 22000
+Depiction: https://besiktasliseba.github.io/repo/depictions/com.besiktasliseba.macstatusbaranddock/
+SileoDepiction: https://besiktasliseba.github.io/repo/depictions/com.besiktasliseba.macstatusbaranddock/depiction.json
+Icon: https://besiktasliseba.github.io/repo/depictions/com.besiktasliseba.macstatusbaranddock/icon.png
+Filename: ./debs/com.besiktasliseba.macstatusbaranddock_1.8.9.9_iphoneos-arm64.deb
+Size: 3948698
+MD5sum: a75e4b247ac804e0c1e8cb4e3171b80d
+SHA1: 026f93ca1bff32a5ebab6d6e1afb0859486c70c0
+SHA256: 044044e0becf771144846a0f884e007d1c9333e2ed8a1703463077a1b95c33ae
