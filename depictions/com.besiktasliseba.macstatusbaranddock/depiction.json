@@ -152,7 +152,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "1.8.9.9"
+          "text": "1.8.9.10"
         },
         {
           "class": "DepictionTableTextView",
@@ -183,6 +183,15 @@
       "tabname": "Changelog",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.8.9.10",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### Improvements\n- With MilkyWay4 and Zetsu, the green button's zoom to full screen now keeps the app's picture at one scale instead of stretching it, and the app takes over once it is ready instead of after a fixed wait. The way back is not squeezed either.\n- Finder, Activity Monitor and the other built-in windows now minimize and come back with the same motion as app windows.\n- Calculator: Basic, Scientific, Programmer and RPN Mode are now in the menu bar's View menu, as on a Mac. They used to be in the Actions menu.\n\n### Fixes\n- With Stage Manager, a window you moved or resized now keeps its place after a respring, such as the one after a package install. It used to jump back to where it was before the move.\n\n### Under the Hood\n- The Stage Manager code was split from one very large file into five smaller parts. It works exactly as before."
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "1.8.9.9",
