@@ -467,6 +467,27 @@ Author: besiktasliseba
 Section: Tweaks
 Depends: firmware (>= 15.0), mobilesubstrate | org.coolstar.libhooker | ellekit, com.opa334.altlist, com.opa334.choicy | com.exile90.icleanerpro
 Conflicts: com.mikiyan1978.macdock
+Replaces: com.besiktasliseba.macdesktop
+Architecture: iphoneos-arm64
+Version: 1.8.9.11
+Installed-Size: 22060
+Depiction: https://besiktasliseba.github.io/repo/depictions/com.besiktasliseba.macstatusbaranddock/
+SileoDepiction: https://besiktasliseba.github.io/repo/depictions/com.besiktasliseba.macstatusbaranddock/depiction.json
+Icon: https://besiktasliseba.github.io/repo/depictions/com.besiktasliseba.macstatusbaranddock/icon.png
+Filename: ./debs/com.besiktasliseba.macstatusbaranddock_1.8.9.11_iphoneos-arm64.deb
+Size: 3969602
+MD5sum: 5915d1a4d9677c1b63bca58bf14cf3a4
+SHA1: adf3a9a8aeefafd57d47a81f47e31675820979d3
+SHA256: 7ae9795ee95701bfb052de9571981a5462f14ae1cf5c531f03b2a45a0d8b31e4
+
+Package: com.besiktasliseba.macstatusbaranddock
+Name: MacStatusBar&Dock
+Description: A macOS-style status bar, menus, windows and Dock for iPadOS. iPad only.
+Maintainer: besiktasliseba
+Author: besiktasliseba
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate | org.coolstar.libhooker | ellekit, com.opa334.altlist, com.opa334.choicy | com.exile90.icleanerpro
+Conflicts: com.mikiyan1978.macdock
 Architecture: iphoneos-arm64
 Version: 1.8.9.2
 Installed-Size: 20048
