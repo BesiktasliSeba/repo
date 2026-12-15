@@ -68,8 +68,9 @@
   <table>
     <tr><td>iPad only</td><td>MacStatusBar&amp;Dock checks your device and does nothing on an iPhone, even one made to look like an iPad by another tweak.</td></tr>
     <tr><td>Tested</td><td>iPad Pro M1, iPadOS 15.6.1 (Dopamine)</td></tr>
-    <tr><td>Tested</td><td>iPad Pro 9.7", iPadOS 16.7.7 (palera1n)</td></tr>
-    <tr><td>Tested</td><td>iPad Pro 12.9" (2nd generation), iPadOS 17.5.1 (palera1n): Stage Manager with TrollPad, Aerial 5.1 and Zetsu</td></tr>
+    <tr><td>Tested</td><td>iPad Pro 11" (M2, 2022), iPadOS 16.6 (Dopamine): the iPad's own Stage Manager</td></tr>
+    <tr><td>Tested</td><td>iPad Pro 9.7", iPadOS 16.7.7 (palera1n, Dopamine)</td></tr>
+    <tr><td>Tested</td><td>iPad Pro 12.9" (2nd generation), iPadOS 17.5.1 (Dopamine): Stage Manager with TrollPad, Aerial 5.1 and Zetsu</td></tr>
     <tr><td>Tested</td><td>iPad Pro 12.9" (4th generation), iPadOS 18.5 (Dopamine): Stage Manager, Aerial 5.1 and Zetsu</td></tr>
     <tr><td>Other iPads</td><td>iPadOS 15 to 18 will likely work (untested)</td></tr>
     <tr><td>Reported by users</td><td>iPad Pro (M2, 2022), iPadOS 16.0 to 16.6, with Stage Manager, Zetsu and Aerial</td></tr>
@@ -107,6 +108,7 @@
   </ul>
 
   <h2>Changelog</h2>
+  <div class="card"><h3>1.8.9.14</h3><h4>Fixes</h4><ul><li>Drag a Corner into a Window in Settings &gt; Windows &amp; Multitasking: the app now stays centered while you drag it, and it turns into the window without a black flash.</li><li>Stage Manager engine on iPads that run Stage Manager without TrollPad: Settings, Photo Booth and the iTunes Store now open as normal windows that you can move, resize and fill. They used to open at one fixed size and place, partly under the Dock.</li><li>Stage Manager engine: the Dock no longer slides down and back up when an app opens or closes.</li><li>Dock: an app you close with the red button now loses its dot right away, and on iPadOS 15 and 16 the dot sits clearly below the icon.</li></ul><h4>Compatibility</h4><ul><li>The iPad Pro 11&quot; (M2, 2022) on iPadOS 16.6 is now tested by the developer with the iPad's own Stage Manager. The compatibility table also has new user reports.</li></ul></div>
   <div class="card"><h3>1.8.9.13</h3><h4>Improvements</h4><ul><li>Run on Power Adapter in Settings &gt; Battery &gt; Battery Health: plugged in below 50%, the iPad now charges to 50% before it keeps the charge, so more battery is left if the power goes out. It used to stop at 20%.</li></ul><h4>Fixes</h4><ul><li>Battery Percentage in Icon in Settings &gt; Status Bar now shows the charging bolt next to the number while the iPad charges, also in Low Power Mode. It used to hide the bolt.</li><li>Charge Limit and Run on Power Adapter: short power drops, such as from a USB hub, no longer end Charge to Full Now or lower the level Run on Power Adapter keeps.</li></ul></div>
   <div class="card"><h3>1.8.9.12</h3><h4>New</h4><ul><li>Drag a Corner into a Window in Settings &gt; Windows &amp; Multitasking (off by default): with Aerial, Zetsu or MilkyWay4, drag a full-screen app's bottom corner inward to turn it into a window. While on, swipes that start in those corners do this instead of Screenshot, Quick Note or going Home.</li></ul></div>
   <div class="card"><h3>1.8.9.11</h3><h4>Fixes</h4><ul><li>Charge Limit in Settings &gt; Battery &gt; Battery Health now keeps holding your limit. After the iPad sat idle for a while, iPadOS could stop the part that holds it, and the iPad then charged past the limit.</li><li>Finder: the iPad and drive icons in the sidebar now line up with the other icons, and their names start where the other names start.</li><li>Recent Windows Strip (iPadOS 15): the Home Screen icons now move aside only while the strip holds a window, and slide back when the last one leaves. They used to stay pushed aside the whole time the strip was on, even when it was empty.</li><li>RAM &amp; CPU: Available memory now counts cached files, as Activity Monitor on a Mac does, so memory that iPadOS can free at once no longer shows as used. Activity Monitor, the memory item in the menu bar and Optimize Performance show the same number.</li></ul></div>
@@ -253,7 +255,7 @@
 
   <p>Also on <a href="https://havoc.app/package/macstatusbardoc">Havoc</a>, with the same package.</p>
 
-  <p class="muted">Version 1.8.9.13 &middot; iPadOS 15.0&ndash;18.x &middot; by besiktasliseba</p>
+  <p class="muted">Version 1.8.9.14 &middot; iPadOS 15.0&ndash;18.x &middot; by besiktasliseba</p>
 </main>
 </body>
 </html>
