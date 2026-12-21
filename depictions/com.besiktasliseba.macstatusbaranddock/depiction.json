@@ -152,7 +152,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "1.9.0.1"
+          "text": "1.9.0.2"
         },
         {
           "class": "DepictionTableTextView",
@@ -183,6 +183,15 @@
       "tabname": "Changelog",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.9.0.2",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### Fixes\n- Settings no longer quits right after you open it on iPadOS 17 when sections or alert banners change while the sidebar loads."
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "1.9.0.1",
