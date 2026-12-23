@@ -7,6 +7,12 @@ To check a download: `shasum -a 256 <file>.deb` (macOS) or `sha256sum <file>.deb
 The checksum shows the file is exactly the one published here. A rebuild of the same source gives the same code, but not a byte-identical
 package (the build adds signatures and timestamps), so compare the source, not the rebuilt file.
 
+## 1.9.3
+
+- Package: [`com.besiktasliseba.macstatusbaranddock_1.9.3_iphoneos-arm64.deb`](debs/com.besiktasliseba.macstatusbaranddock_1.9.3_iphoneos-arm64.deb) (9,331,006 bytes)
+- SHA-256: `e27a4b27627f9e9f6a538b90b0366dfb8f370873515e79f6fbbd798afbcc2fb0`
+- Source: [`85e9f44`](https://github.com/BesiktasliSeba/MacStatusBarAndDock/commit/85e9f444081ef99c6c8a4e251b2b83c44cea24fa) (2026-12-23)
+
 ## 1.9.2
 
 - Package: [`com.besiktasliseba.macstatusbaranddock_1.9.2_iphoneos-arm64.deb`](debs/com.besiktasliseba.macstatusbaranddock_1.9.2_iphoneos-arm64.deb) (9,199,928 bytes)
