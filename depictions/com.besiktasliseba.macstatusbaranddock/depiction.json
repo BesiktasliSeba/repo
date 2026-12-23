@@ -152,7 +152,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "1.9.3"
+          "text": "1.9.3.1"
         },
         {
           "class": "DepictionTableTextView",
@@ -183,6 +183,15 @@
       "tabname": "Changelog",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.9.3.1",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### Fixes\n- On iPadOS 16 and 17, your unsent text stays when you leave an app while typing, such as a chat app. Apps with a bar of buttons above the keyboard used to close after about ten seconds."
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "1.9.3",
