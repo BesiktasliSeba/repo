@@ -57,7 +57,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "A MacBook-style desktop for your jailbroken iPad. A menu bar with real app menus, Mac windows, a magnifying Dock and much more. It works with just your fingers or with a keyboard and trackpad or mouse, in every orientation. Optional extras, like the auto-hiding menu bar, start switched **off**, and most features have their own switch in Settings.",
+          "markdown": "A MacBook-style desktop for your jailbroken iPad. A menu bar with real app menus, Mac windows, a magnifying Dock and much more. It works with just your fingers or with a keyboard and trackpad or mouse, in every orientation. Optional extras, like the auto-hiding menu bar, start switched **off**, and most features have their own switch in Settings.\n\n**Security:** Web apps run on Firefox's engine (162.0.2 in 1.9.5.1) instead of Safari's older one. With Open Links in Reynard, links that apps open in your browser go there too. Web apps and Reynard run outside the App Store's sandbox; the current engine is what protects them. No analytics. More on GitHub.",
           "useSpacing": true
         },
         {
