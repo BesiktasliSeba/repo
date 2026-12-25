@@ -136,7 +136,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "1.9.5.1"
+          "text": "1.9.5.2"
         }
       ]
     },
@@ -144,6 +144,15 @@
       "tabname": "Changelog",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.9.5.2",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Genie Effect: the yellow light sends a window into the Dock, as on a Mac\n- Drag a window to a screen edge to tile it (off until you turn it on)\n- Less than half the processor time while nobody touches the iPad\n- Lock Screen: a hardware keyboard no longer reaches the desktop behind it\n- TV or monitor: moving apps there and back no longer crashes the Home Screen"
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "1.9.5.1",
@@ -179,15 +188,6 @@
         {
           "class": "DepictionMarkdownView",
           "markdown": "- Unsent text stays when an app is left while typing"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "1.9.3",
-          "useBoldText": true
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- Save Downloads To: pick the folder for each download\n- Traffic lights grow under a finger\n- Links can open in Reynard instead of Safari"
         },
         {
           "class": "DepictionSeparatorView"
