@@ -2,7 +2,7 @@
   "minVersion": "0.1",
   "class": "DepictionTabView",
   "tintColor": "#0A84FF",
-  "headerImage": "https://besiktasliseba.github.io/repo/depictions/com.besiktasliseba.macstatusbaranddock/screenshots/banner.jpg",
+  "headerImage": "https://besiktasliseba.github.io/repo/depictions/com.besiktasliseba.macstatusbaranddock/screenshots/banner-2.jpg",
   "tabs": [
     {
       "tabname": "Details",
@@ -14,28 +14,36 @@
           "itemSize": "{240, 180}",
           "screenshots": [
             {
-              "url": "https://besiktasliseba.github.io/repo/depictions/com.besiktasliseba.macstatusbaranddock/screenshots/01-apple-menu.jpg",
-              "accessibilityText": "The Apple menu open over Calendar, Clock and Tips windows"
+              "url": "https://besiktasliseba.github.io/repo/depictions/com.besiktasliseba.macstatusbaranddock/screenshots/01-desktop.jpg",
+              "accessibilityText": "A Mac-style desktop with a menu bar, three windows, desktop icons and a magnified Dock"
             },
             {
-              "url": "https://besiktasliseba.github.io/repo/depictions/com.besiktasliseba.macstatusbaranddock/screenshots/06-window-tiling.jpg",
-              "accessibilityText": "The Window menu with its tiling options over three tiled windows"
+              "url": "https://besiktasliseba.github.io/repo/depictions/com.besiktasliseba.macstatusbaranddock/screenshots/02-genie-effect.jpg",
+              "accessibilityText": "A window flowing into its Dock icon with the Genie Effect"
             },
             {
-              "url": "https://besiktasliseba.github.io/repo/depictions/com.besiktasliseba.macstatusbaranddock/screenshots/09-finder.jpg",
-              "accessibilityText": "A Finder window showing the Desktop folder"
+              "url": "https://besiktasliseba.github.io/repo/depictions/com.besiktasliseba.macstatusbaranddock/screenshots/07-tv-desktop.jpg",
+              "accessibilityText": "A desktop with menu bar, Dock and windows on a TV, beside the iPad's own screen"
             },
             {
-              "url": "https://besiktasliseba.github.io/repo/depictions/com.besiktasliseba.macstatusbaranddock/screenshots/08-mission-control.jpg",
-              "accessibilityText": "Mission Control with three windows and two desktops"
+              "url": "https://besiktasliseba.github.io/repo/depictions/com.besiktasliseba.macstatusbaranddock/screenshots/04-finder.jpg",
+              "accessibilityText": "A Finder window with a right-click menu, desktop icons and sticky notes"
             },
             {
-              "url": "https://besiktasliseba.github.io/repo/depictions/com.besiktasliseba.macstatusbaranddock/screenshots/04-dock-styles.jpg",
-              "accessibilityText": "The three Dock styles: Glass Shelf, Frosted and Default"
+              "url": "https://besiktasliseba.github.io/repo/depictions/com.besiktasliseba.macstatusbaranddock/screenshots/03-tiling.jpg",
+              "accessibilityText": "Calendar and Clock tiled to the left and right half of the screen"
             },
             {
-              "url": "https://besiktasliseba.github.io/repo/depictions/com.besiktasliseba.macstatusbaranddock/screenshots/10-control-center.jpg",
-              "accessibilityText": "The Mac-style Control Center"
+              "url": "https://besiktasliseba.github.io/repo/depictions/com.besiktasliseba.macstatusbaranddock/screenshots/05-mac-switcher.jpg",
+              "accessibilityText": "Mac Switcher with three desktops and three windows"
+            },
+            {
+              "url": "https://besiktasliseba.github.io/repo/depictions/com.besiktasliseba.macstatusbaranddock/screenshots/06-web-app.jpg",
+              "accessibilityText": "Wikipedia as a web app in its own window beside Clock and Calculator"
+            },
+            {
+              "url": "https://besiktasliseba.github.io/repo/depictions/com.besiktasliseba.macstatusbaranddock/screenshots/08-battery-and-control-center.jpg",
+              "accessibilityText": "The battery menu and the Mac-style Control Center"
             }
           ]
         },
