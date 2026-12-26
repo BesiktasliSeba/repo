@@ -991,6 +991,27 @@ Depends: firmware (>= 15.0), mobilesubstrate | org.coolstar.libhooker | ellekit,
 Conflicts: com.mikiyan1978.macdock
 Replaces: com.besiktasliseba.macdesktop
 Architecture: iphoneos-arm64
+Version: 1.9.5.3
+Installed-Size: 48288
+Depiction: https://besiktasliseba.github.io/repo/depictions/com.besiktasliseba.macstatusbaranddock/
+SileoDepiction: https://besiktasliseba.github.io/repo/depictions/com.besiktasliseba.macstatusbaranddock/depiction.json
+Icon: https://besiktasliseba.github.io/repo/depictions/com.besiktasliseba.macstatusbaranddock/icon.png
+Filename: ./debs/com.besiktasliseba.macstatusbaranddock_1.9.5.3_iphoneos-arm64.deb
+Size: 9869898
+MD5sum: 831e693bfe4103b3a8b3c7caaef35407
+SHA1: ba2ca06c24bddb5b2609275bb65e166c968ed5b8
+SHA256: 899a83bd64dba7d274157bc0f10ce2c685e78151c6ff4721772da4fd884b4c34
+
+Package: com.besiktasliseba.macstatusbaranddock
+Name: MacStatusBar&Dock
+Description: A macOS-style status bar, menus, windows and Dock for iPadOS. iPad only.
+Maintainer: besiktasliseba
+Author: besiktasliseba
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate | org.coolstar.libhooker | ellekit, com.opa334.altlist, com.opa334.choicy | com.exile90.icleanerpro
+Conflicts: com.mikiyan1978.macdock
+Replaces: com.besiktasliseba.macdesktop
+Architecture: iphoneos-arm64
 Version: 1.9.5
 Installed-Size: 46284
 Depiction: https://besiktasliseba.github.io/repo/depictions/com.besiktasliseba.macstatusbaranddock/

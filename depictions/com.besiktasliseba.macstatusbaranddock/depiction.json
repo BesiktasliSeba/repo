@@ -144,7 +144,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "1.9.5.2"
+          "text": "1.9.5.3"
         }
       ]
     },
@@ -152,6 +152,15 @@
       "tabname": "Changelog",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.9.5.3",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Finder opens zip, rar, 7z and more, and makes zip files\n- Finder shows progress and asks before it replaces a file\n- Answer a notification right in its Mac banner\n- Web apps can send notifications (off until you turn it on)\n- More than 100 fixes, many of them for external displays"
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "1.9.5.2",
@@ -187,15 +196,6 @@
         {
           "class": "DepictionMarkdownView",
           "markdown": "- Desktop icons and Finder windows on a TV or monitor\n- Install App Store files (.ipa) from Finder\n- iPadOS 18: the tweak's pages stand beside Apple's in Settings\n- Stage Manager: deleting an app no longer crashes the Home Screen"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "1.9.3.1",
-          "useBoldText": true
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- Unsent text stays when an app is left while typing"
         },
         {
           "class": "DepictionSeparatorView"
